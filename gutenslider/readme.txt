@@ -1,10 +1,10 @@
-=== Gutenslider — Slider Block for the Block Editor ===
+=== Gutenslider – Image & Video Slider Block ===
 Contributors: eedee
 Tags: slider, carousel, slideshow, image slider, video slider
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 7.3.8
+Stable tag: 7.3.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,11 @@ The JavaScript and CSS in `build/` are compiled from the human-readable sources 
 * [Swiper](https://swiperjs.com/) 14.3.0 (MIT) for the slide transitions, bundled from npm; source: [github.com/nolimits4web/swiper](https://github.com/nolimits4web/swiper).
 * [Freemius SDK](https://github.com/Freemius/wordpress-sdk) (GPL) for Pro licenses.
 
+= More from eedee =
+
+* [Wisp Gallery](https://wordpress.org/plugins/wisp-gallery/): filterable galleries for the block editor (masonry, justified rows, grid, carousel, accordion).
+* [Product Slider Block for WooCommerce](https://wordpress.org/plugins/woo-product-slider-block/): blocks that show your shop's products as a slider, a card or a product gallery.
+
 == External services ==
 
 The free plugin makes no requests to other servers on its own: no tracking, no remote fonts or scripts, and nothing is sent from your site unless you allow it on the opt-in screen (see Freemius below). Slide images and videos come from your own Media Library; only video slides from links, which you add yourself, contact the video's platform (see below). On the page, a platform's player loads only when its slide is shown or its play button is clicked; from then on that platform receives the visitor's IP address and browser data, as with any embedded video. Pages without such slides contact nothing.
@@ -131,6 +136,12 @@ You can help translate Gutenslider at [translate.wordpress.org](https://translat
 
 == Changelog ==
 
+= 7.3.9 =
+_2026-12-16_
+
+* Tested with WordPress 7.2.
+* The plugin is now called "Gutenslider – Image & Video Slider Block".
+
 = 7.3.8 =
 _2026-11-04_
 
@@ -184,16 +195,6 @@ _2026-10-25_
 * After activation, Gutenslider asks once whether you want to opt in to update and security emails through Freemius; nothing is sent unless you allow it, and "Skip" keeps it that way.
 * The plugin directory lists the Slide block again, next to Gutenslider.
 
-= 7.2.2 =
-_2026-10-22_
-
-* Now free: the flip effect, transition time and time per slide, arrow positions, offsets, spacing and blend mode, dot positions and offset, divider height and invert, lightbox thumbnails, heading and text, the fade opening and lightbox colors, and blend modes and opacity for the slide content.
-* Gutenslider Pro's features are in Pro's own code only: coverflow, cards and cube, the shaped and WebGL effects, numbers, progress bar and a few dots at a time, the pill and line dots, scroll parallax, arrows that follow the pointer, the lightbox zoom and the Vimeo, Dailymotion and TikTok players. The free plugin does not check for a license anywhere.
-* The free plugin reads YouTube playlists from their public feed (the newest 15 videos) and tells Shorts apart by the feed; Pro reads the playlist page (up to 100) and finds Shorts from any link.
-* A slide whose video comes from a platform without a player here shows its poster.
-* Fix: a slider with a spacing preset as block gap no longer needs PHP 8 (works on PHP 7.4 again).
-* Updated Swiper to 14.3.0; build/ no longer keeps chunks from earlier builds.
-* The plugin ships its build setup (package.json, package-lock.json, webpack.config.js) next to the sources in src/.
 
 
 
